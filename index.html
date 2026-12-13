@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Marian Veronica Malimbag | Portfolio</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #ffd8ef;
+            color: #25251f;
+        }
+
+        /* HEADER */
+
+        header {
+            padding: 25px 5%;
+            border-bottom: 1px solid #ded9ce;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h2 {
+            font-family: Georgia, serif;
+            font-size: 28px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #25251f;
+            margin-left: 20px;
+            font-size: 17px;
+        }
+
+        nav a:hover {
+            color: #ff0062;
+        }
+
+        section {
+            padding: 75px 5%;
+        }
+
+        /* HOME */
+
+        .hero {
+            min-height: 550px;
+            display: flex;
+            align-items: center;
+            gap: 35px;
+        }
+
+        .hero-content {
+            flex: 1;
+        }
+
+        .small-title {
+            color: #ff0062;
+            letter-spacing: 2px;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 {
+            font-family: Georgia, serif;
+            font-size: clamp(45px, 8vw, 80px);
+            line-height: 1.05;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 span {
+            color: #ff0062;
+            font-style: italic;
+        }
+
+        .hero p {
+            color: #62615a;
+            font-size: 19px;
+            line-height: 1.7;
+            max-width: 550px;
+            margin-bottom: 30px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #25251f;
+            color: white;
+            padding: 18px 25px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background: #ff0062;
+        }
+
+        .hero-image {
+            flex: 1;
+            width: 40%;
+            min-height: 300px;
+            height: 300px;
+            max-height: 300px;
+            background: #e9b9d5;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+            margin: 0 auto;
+            overflow: hidden;
+        }
+
+        .hero-image div {
+            background: #fff4e9;
+            width: 90%;
+            padding: 10px;
+            border-radius: 12px;
+            border: 2px solid #ff0062;
+            transform: rotate(-2deg);
+            text-align: center;
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: 200%;
+            max-height: 300px;
+            object-fit: contain;
+            border-radius: 10px;
+}
+
+        .hero {
+            min-height: auto;
+            height: auto;
+            padding: 40px 5%;
+            align-items: center;
+            gap: 30px;
+            overflow: hidden;
+}
+
+        .projects {
+            position: relative;
+            clear: both;
+}
+
+
+        /* PROJECTS */
+
+        .projects {
+            border-top: 1px solid #ded9ce;
+        }
+
+        .section-heading {
+            font-family: Georgia, serif;
+            font-size: clamp(40px, 7vw, 65px);
+            margin-bottom: 15px;
+        }
+
+        .section-heading span {
+            color: #ff075e;
+        }
+
+        .section-description {
+            color: #66645e;
+            font-size: 20px;
+            margin-bottom: 40px;
+            line-height: 1.6;
+        }
+
+        .project-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .project-card {
+            background: #fffefa;
+            border: 1px solid #ded9ce;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* ACTUAL PROJECT IMAGES */
+
+        .project-preview {
+            height: 380px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 15px;
+            background: #f0eee2;
+        }
+
+        .project-preview img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            display: block;
+            border-radius: 8px;
+        }
+
+        .project-info {
+            padding: 30px;
+        }
+
+        .category {
+            color: #ff0062;
+            letter-spacing: 2px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .project-info h2 {
+            font-family: Georgia, serif;
+            font-size: 30px;
+            margin: 12px 0;
+        }
+
+        .project-info p {
+            color: #66645e;
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        details {
+            margin-top: 25px;
+            font-size: 17px;
+        }
+
+        summary {
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        details p {
+            margin-top: 15px;
+        }
+
+        /* ABOUT */
+
+        .about {
+            background: #f0eee2;
+        }
+
+        .about p {
+            color: #62615a;
+            font-size: 20px;
+            line-height: 1.8;
+            max-width: 750px;
+            margin: 20px 0;
+        }
+
+        .skills {
+            margin-top: 35px;
+        }
+
+        .skills h3 {
+            margin-bottom: 20px;
+        }
+
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skill-list span {
+            border: 1px solid #c9c4b8;
+            border-radius: 30px;
+            padding: 12px 20px;
+            background: #faf7ef;
+        }
+
+        /* CONTACT */
+
+        .contact p {
+            font-size: 20px;
+            color: #62615a;
+            margin: 20px 0;
+        }
+
+        .contact a {
+            color: hsl(338, 100%, 50%);
+            font-weight: bold;
+        }
+
+        /* FOOTER */
+
+        footer {
+            border-top: 1px solid #ded9ce;
+            padding: 30px 5%;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 15px;
+            color: #66645e;
+        }
+
+        footer a {
+            color: #25251f;
+            text-decoration: none;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 700px) {
+
+            header {
+                display: block;
+            }
+
+            nav {
+                margin-top: 15px;
+            }
+
+            nav a {
+                margin: 10px 15px 0 0;
+                display: inline-block;
+            }
+
+            .hero {
+                flex-direction: column;
+                align-items: stretch;
+                padding-top: 60px;
+            }
+
+            .hero-image {
+                min-height: 260px;
+            }
+
+            .project-container {
+                grid-template-columns: 1fr;
+            }
+
+            .project-preview {
+                height: 400px;
+            }
+
+            section {
+                padding: 60px 5%;
+            }
+
+            footer {
+                flex-direction: column;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <h2>Marian Veronica Malimbag.</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#projects">Work</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <!-- HOME SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="small-title">
+                CREATIVE DESIGN
+            </p>
+
+            <h1>
+                Marian Veronica
+                <span>Malimbag.</span>
+            </h1>
+
+            <p>
+                Welcome to my portfolio! I am a student who
+                enjoys creating pubmats, posters, and
+                infographics. I also enjoy learning HTML
+                and CSS to improve my skills.
+            </p>
+
+            <a href="#projects" class="button">
+                Explore my projects
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+
+            <div>
+                <img src="images/My Creative.png"
+                alt="My Creative Portfolio">
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+
+    <section class="projects" id="projects">
+
+        <h1 class="section-heading">
+            My projects<span>.</span>
+        </h1>
+
+        <p class="section-description">
+            Here are some of my actual creative works
+            and editing projects.
+        </p>
+
+        <div class="project-container">
+
+
+            <!-- PROJECT 1: PUBMAT -->
+
+            <div class="project-card">
+
+                <div class="project-preview">
+
+                    <img
+                        src="images/pubmat.jpg"
+                        alt="Pasadong Midterm Cutie Pubmat"
+                    >
+
+                </div>
+
+                <div class="project-info">
+
+                    <p class="category">
+                        GRAPHIC DESIGN
+                    </p>
+
+                    <h2>Pubmat Design</h2>
+
+                    <p>
+                        Pasadong Midterm Cutie is a publication
+                        material designed for the Association
+                        of Computer Science Students.
+                    </p>
+
+                    <details>
+
+                        <summary>Project details</summary>
+
+                        <p>
+                            This design uses purple and yellow
+                            colors, creative text arrangements,
+                            and school-related elements to
+                            create an attractive publication
+                            material.
+                        </p>
+
+                    </details>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROJECT 2: POSTER -->
+
+            <div class="project-card">
+
+                <div class="project-preview">
+
+                    <img
+                        src="images/womens month.png"
+                        alt="National Women's Month Poster"
+                    >
+
+                </div>
+
+                <div class="project-info">
+
+                    <p class="category">
+                        CREATIVE DESIGN
+                    </p>
+
+                    <h2>Poster Design</h2>
+
+                    <p>
+                        A National Women's Month poster
+                        celebrating women's achievements,
+                        strength, and contributions.
+                    </p>
+
+                    <details>
+
+                        <summary>Project details</summary>
+
+                        <p>
+                            This poster features a purple
+                            background, creative typography,
+                            and images of inspiring Filipino
+                            women to communicate its message.
+                        </p>
+
+                    </details>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROJECT 3: INFOGRAPHIC -->
+
+            <div class="project-card">
+
+                <div class="project-preview">
+
+                    <img
+                        src="images/infographic.jpg"
+                        alt="Patterns and Numbers in Nature and the World Infographic"
+                    >
+
+                </div>
+
+                <div class="project-info">
+
+                    <p class="category">
+                        INFORMATION DESIGN
+                    </p>
+
+                    <h2>Infographic Design</h2>
+
+                    <p>
+                        An educational infographic about
+                        patterns and numbers found in
+                        nature and the world.
+                    </p>
+
+                    <details>
+
+                        <summary>Project details</summary>
+
+                        <p>
+                            This infographic presents
+                            mathematical concepts, examples
+                            of patterns in nature, and
+                            real-life applications using
+                            pictures, colors, and organized
+                            information.
+                        </p>
+
+                    </details>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about" id="about">
+
+        <h1 class="section-heading">
+            About me<span>.</span>
+        </h1>
+
+        <p>
+            Hi! My name is Marian Veronica T. Malimbag.
+            I am a student who enjoys being creative and
+            learning new things. I like editing and making
+            pubmats, posters, and infographics. I am also
+            learning web development using HTML and CSS.
+            This portfolio is a way for me to share my
+            interests, skills, and creative works.
+        </p>
+
+        <div class="skills">
+
+            <h3>My skills and interests</h3>
+
+            <div class="skill-list">
+
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>Graphic Design</span>
+                <span>Photo Editing</span>
+                <span>Pubmat Design</span>
+                <span>Poster Design</span>
+                <span>Infographics</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section class="contact" id="contact">
+
+        <h1 class="section-heading">
+            Get in touch<span>.</span>
+        </h1>
+
+        <p>
+            Thank you for visiting my personal portfolio!
+        </p>
+
+        <p>
+            Send me an email:
+        </p>
+
+        <p>
+            <a href="mailto:veronicamalimbag@gmail.com">
+                veronicamalimbag@gmail.com
+            </a>
+        </p>
+
+        <p>
+            Facebook:
+            <a
+                href="https://www.facebook.com/veronicamalimbag"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Visit my Facebook
+            </a>
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 Marian Veronica T. Malimbag
+        </p>
+
+        <a href="#home">
+            Back to top ↑
+        </a>
+
+    </footer>
+
+</body>
+
+</html>
